@@ -1,5 +1,7 @@
 # repeater
 
+[日本語](README.ja.md)
+
 <p align="center">
   <a href="https://github.com/shaankhosla/repeater/actions/workflows/ci.yaml">
     <img alt="CI Status" src="https://img.shields.io/github/actions/workflow/status/shaankhosla/repeater/ci.yaml?branch=main&label=CI&logo=github" />
